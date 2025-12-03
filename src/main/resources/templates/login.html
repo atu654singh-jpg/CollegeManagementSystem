@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login - College Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            max-width: 400px;
+            margin: auto;
+            background: #f2f2f2;
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input[type=email] {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0 20px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #2575fc;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        button:hover { background-color: #155dfc; }
+        .error {
+            color: red;
+            margin-bottom: 15px;
+        }
+        a {
+            display: block;
+            margin-top: 15px;
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Student Login</h2>
+
+<form method="post" th:action="@{/login}" th:object="${student}">
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" th:field="*{email}" required /><br>
+
+    <div th:if="${error}" class="error" th:text="${error}"></div>
+
+    <button type="submit">Login</button>
+</form>
+
+<p><a href="/">Back to Home</a></p>
+
+</body>
+</html>

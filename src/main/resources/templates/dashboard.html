@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard - College Management System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 25px 50px;
+            background: #f5f8ff;
+            min-height: 100vh;
+        }
+        h2 {
+            color: #2575fc;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 0px 10px #aaa;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #2575fc;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f9ff;
+        }
+        .welcome-msg {
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: #555;
+        }
+        .logout-link {
+            display:inline-block;
+            margin-bottom: 15px;
+            background-color: #ff4b4b;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            float: right;
+        }
+        .logout-link:hover {
+            background-color: #e03e3e;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Dashboard</h2>
+
+<a href="/logout" class="logout-link">Logout</a>
+
+<div class="welcome-msg" th:text="'Welcome, ' + ${studentName} + '!'"></div>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr th:each="stu : ${students}">
+            <td th:text="${stu.id}"></td>
+            <td th:text="${stu.name}"></td>
+            <td th:text="${stu.email}"></td>
+            <td th:text="${stu.course}"></td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

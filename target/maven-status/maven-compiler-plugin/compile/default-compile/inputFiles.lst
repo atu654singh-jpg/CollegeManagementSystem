@@ -1,0 +1,7 @@
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/CollegeManagementSystemApplication.java
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/repository/CourseRepository.java
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/repository/StudentRepository.java
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/entity/Student.java
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/controller/CollegeController.java
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/service/CollegeService.java
+/home/atu654singh/CollegeManagementSystem/src/main/java/com/college/entity/Course.java
